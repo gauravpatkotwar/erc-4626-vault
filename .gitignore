@@ -1,0 +1,22 @@
+# Foundry
+/out
+/cache
+/broadcast
+/.gas-snapshot
+
+# Node
+/node_modules
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
